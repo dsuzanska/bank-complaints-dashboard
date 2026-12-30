@@ -4,7 +4,7 @@ python export.py                                           full database
 python export.py --db data/sample.db --out sample_output   example files
 
 results/*.csv                     one file per query, 01 to 08
-powerbi/complaints_powerbi.xlsx   the table the Power BI report is built on
+powerbi/complaints_powerbi.xlsx   the table for the planned Power BI report
 """
 import argparse
 import csv

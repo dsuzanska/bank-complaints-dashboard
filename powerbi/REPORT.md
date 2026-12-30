@@ -1,4 +1,6 @@
-# Power BI report
+# Planned Power BI report
+
+This is the design. The report has not been built yet, and the images are layouts drawn in Python.
 
 Data: `complaints_powerbi.xlsx`, table `Complaints`. One row stands for one month, theme,
 problem, product and company, so counts are always added up, never counted by row.
