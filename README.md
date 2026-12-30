@@ -19,7 +19,7 @@ themes that are close to non-financial risk:
 
 | Theme | Examples | Complaints |
 |---|---|---|
-| Payment errors | deposits and withdrawals, banking errors, money not available when promised | 167,355 |
+| Payment errors | deposits and withdrawals, banking errors, other transaction problems ([why](#why-other-transaction-problem-counts-as-a-payment-error)) | 167,355 |
 | Fraud | scams, unauthorised transactions, accounts opened without consent | 111,228 |
 | Access problems | no access to an account or mobile wallet, card does not work | 31,606 |
 
@@ -36,8 +36,46 @@ themes that are close to non-financial risk:
   - *Block (Cash App):* 27,929 complaints. They peaked on 17 January, the day after the CFPB
     [ordered the company to refund customers](https://www.consumerfinance.gov/enforcement/actions/block-inc/).
     The timing suggests a reaction to the news, not a technical failure.
+  - *Early Warning Services (Zelle):* 14,405 complaints. In the same month,
+    [videos on TikTok wrongly promised money](https://www.consumerreports.org/money/scams-fraud/cfpb-not-giving-money-to-people-scammed-on-zelle-cash-app-a9372236265/)
+    to anyone who complained to the CFPB about Zelle.
 
   A jump in complaints is a reason to look closer, not proof of an incident.
+
+### Why "Other transaction problem" counts as a payment error
+
+This CFPB issue is the largest and the most debatable part of the theme: 62,709 complaints,
+37% of all payment errors. Two thirds of them (42,521) arrived in January 2025.
+
+**Reasons for the choice**
+
+- The [CFPB complaint form](https://files.consumerfinance.gov/f/documents/cfpb_consumer-complaint-form-product-issue-options_2026.pdf)
+  describes it as "unauthorized transaction, cancellation, refund". It is offered only for
+  money transfers and virtual currency, and it concerns a transaction, not fees or service.
+- The form offers "Fraud or scam" as a separate choice for the same products. Customers who
+  saw their case mainly as fraud could choose that instead.
+
+**What speaks against it**
+
+- The issue is mixed. Unauthorised transactions belong to fraud, and the data has no sub-issue
+  to separate them. The number of payment errors is therefore an upper estimate.
+- Of the January 2025 complaints, 41,818 concern Block (Cash App) and Early Warning Services
+  (Zelle). Consumer Reports found that [videos on TikTok wrongly promised money](https://www.consumerreports.org/money/scams-fraud/cfpb-not-giving-money-to-people-scammed-on-zelle-cash-app-a9372236265/)
+  to anyone who complained to the CFPB about Zelle. The peak therefore does not show that many
+  payments failed in that month.
+
+**How much the choice matters**
+
+| | With this issue | Without it |
+|---|---|---|
+| Payment errors in total | 167,355 | 104,646 |
+| Payment errors in January 2025 | 50,570 | 8,049 |
+| Change January to November, 2025 to 2026 | -47.7% | +15.6% |
+| Answered on time, all three themes | 98.7% | 98.6% |
+
+The trend depends on this choice: the apparent fall in 2026 comes from the January 2025 peak.
+Without this issue, payment errors keep growing. To test another grouping, change the line in
+`data/issue_map.csv` and run `load.py` and `export.py` again.
 
 ## Queries
 
@@ -121,8 +159,8 @@ download of 29 December 2026, no row was rejected and none was a duplicate.
 - Complaints are what customers report. They are not confirmed incidents, and large
   companies naturally receive more of them.
 - The CFPB has no category for outages. "Access problems" is the closest match.
-- Some CFPB categories are mixed. "Problem using a debit or ATM card" covers fees as well as
-  unauthorised use, so it is not counted in any theme.
+- Some CFPB categories are mixed. "Problem using a debit or ATM card" covers unauthorised use,
+  fees and disputes, so no theme clearly fits and it is not counted in any.
 - 6,499 complaints were still in progress on 29 December 2026, mostly from November. The
   on-time share for November can still change.
 - The CFPB updates the database regularly, so a new download gives slightly different numbers.
