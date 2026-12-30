@@ -165,9 +165,19 @@ download of 29 December 2026, no row was rejected and none was a duplicate.
   on-time share for November can still change.
 - The CFPB updates the database regularly, so a new download gives slightly different numbers.
 
-## Kurzfassung (Deutsch)
+## Summary
 
-Das Projekt lädt öffentliche Beschwerden über US-Banken und Zahlungsdienste über die API der
-Aufsichtsbehörde CFPB in eine SQLite-Datenbank. Acht SQL-Abfragen zeigen Entwicklung,
-Problemarten und den Anteil fristgerechter Antworten. Die Themen Betrug, Zahlungsfehler und
-Zugangsprobleme liegen nahe am nichtfinanziellen Risiko.
+The project collects publicly available complaints about US banks and payment services through the Consumer Financial Protection Bureau (CFPB) API and stores them in a SQLite database. Eight SQL queries analyse complaint trends, issue categories and the share of complaints receiving timely responses. Topics such as fraud, payment errors and access issues are relevant to non-financial risk management.
+
+### AI-Assisted Development
+
+AI tools were used to support code implementation, debugging and documentation. All AI-generated outputs were reviewed and validated by the developer.
+
+| Area | AI Contribution | Developer Responsibility |
+|---|---|---|
+| Architecture & Implementation | Code suggestions, project structure and debugging. | Design decisions and understanding of implemented logic. |
+| Data & SQL | Assistance with data processing, SQL queries and KPI formulas. | Data quality rules, query validation and metric definitions. |
+| Analysis & Visualisation | Analytical hypotheses and dashboard suggestions. | Interpretation of results and justification of visual choices. |
+| Testing & Documentation | Test case suggestions and documentation drafts. | Verification of correctness and factual accuracy. |
+
+**Principle:** AI-assisted implementation, independently validated results.
