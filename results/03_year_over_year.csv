@@ -1,0 +1,9 @@
+theme,year,complaints,year_before,change_pct
+Access problems,2025,9695,7594,27.7
+Access problems,2026,12272,9695,26.6
+Fraud,2025,37043,23447,58.0
+Fraud,2026,44528,37043,20.2
+Other,2025,110951,80768,37.4
+Other,2026,121597,110951,9.6
+Payment errors,2025,88266,26129,237.8
+Payment errors,2026,46156,88266,-47.7

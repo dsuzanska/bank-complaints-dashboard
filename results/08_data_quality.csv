@@ -1,0 +1,8 @@
+check_name,row_count
+rows in total,641731
+rejected while loading,0
+duplicates skipped,0
+no issue given,5
+no state given,7099
+still in progress,6499
+in issue_map but never in the data,0

@@ -1,0 +1,30 @@
+issue,sub_issue,theme
+Fraud or scam,,Fraud
+Unauthorized transactions or other transaction problem,,Fraud
+Problem with a lender or other company charging your account,Transaction was not authorized,Fraud
+Problem with a purchase shown on your statement,Card was charged for something you did not purchase with the card,Fraud
+Problem with a purchase or transfer,Charged for a purchase or transfer you did not make with the card,Fraud
+Getting a credit card,Card opened without my consent or knowledge,Fraud
+Getting a credit card,Sent card you never applied for,Fraud
+Opening an account,Account opened without my consent or knowledge,Fraud
+Managing an account,Deposits and withdrawals,Payment errors
+Managing an account,Deposits or withdrawals,Payment errors
+Managing an account,Funds not handled or disbursed as instructed,Payment errors
+Managing an account,Banking errors,Payment errors
+Managing an account,Problem making or receiving payments,Payment errors
+Other transaction problem,,Payment errors
+Money was not available when promised,,Payment errors
+Wrong amount charged or received,,Payment errors
+Incorrect exchange rate,,Payment errors
+Problem when making payments,Problem during payment process,Payment errors
+Problem with a purchase shown on your statement,Overcharged for something you did purchase with the card,Payment errors
+Problem with a purchase or transfer,Overcharged for a purchase or transfer you did make with the card,Payment errors
+Problem with a lender or other company charging your account,Money was taken from your account on the wrong day or for the wrong amount,Payment errors
+Managing an account,Problem accessing account,Access problems
+Trouble accessing funds in your mobile or digital wallet,,Access problems
+Trouble using your card,Can't use card to make purchases,Access problems
+Trouble using the card,Trouble using the card to spend money in a store or online,Access problems
+Trouble using the card,Problem using the card to withdraw money from an ATM,Access problems
+Trouble using the card,Trouble using the card to pay a bill,Access problems
+Trouble using the card,Trouble using the card to send money to another person,Access problems
+Trouble using the card,Problem with direct deposit,Access problems
