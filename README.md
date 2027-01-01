@@ -2,12 +2,12 @@
 
 What do customers of US banks and payment companies complain about, and do they get an
 answer on time? This project loads public complaints from the US regulator CFPB into a
-database and answers eight questions with SQL. A Power BI report is planned: its data table,
-measures and layout are ready, the report itself is not built yet.
+database, answers eight questions with SQL and shows the main results in a one-page Power BI
+report.
 
-![Planned layout of report page 1](powerbi/page_1_layout.png)
+![Power BI report: complaints per month and the ten most common problems](powerbi/report_page_1.png)
 
-*Planned layout, drawn in Python with the real figures. Not a Power BI screenshot.*
+*Screenshot of the Power BI report. The file is [powerbi/complaints_report.pbix](powerbi/complaints_report.pbix).*
 
 ## Data
 
@@ -135,7 +135,13 @@ An interrupted download continues with the first missing month. For another peri
 `sqlite3 -header -column data/complaints.db < sql/04_timely_by_month.sql`
 
 The downloaded files and the database (about 340 MB) are not part of the repository.
-The planned Power BI pages and the measures are described in [powerbi/REPORT.md](powerbi/REPORT.md).
+
+**4. Open the report**
+
+`powerbi/complaints_report.pbix` opens in Power BI Desktop, which runs on Windows only. The data
+is already inside the file. To refresh it, set the path to your copy of `complaints_powerbi.xlsx`
+under *Transform data > Data source settings*. The measures, visuals and check values are in
+[powerbi/REPORT.md](powerbi/REPORT.md).
 
 ## How the data is checked
 
